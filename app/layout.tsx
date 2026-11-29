@@ -4,7 +4,7 @@ import "@fontsource/baloo-thambi-2/600.css";
 import "@fontsource/baloo-thambi-2/800.css";
 import "@fontsource/mukta-malar/400.css";
 import "@fontsource/mukta-malar/600.css";
-import "./bootstrap-grid.scss";
+import "./bootstrap-grid.css";
 import "./globals.css";
 import { site } from "@/lib/content";
 
