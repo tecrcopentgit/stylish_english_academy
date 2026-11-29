@@ -11,6 +11,8 @@ import Hero from "./Hero";
 import Structure from "./Structure";
 import Tilt from "./Tilt";
 
+import Image from "next/image";
+
 type Photos = Record<string, string>;
 const accents = ["#f2b34c", "#8fc6d0", "#f29a94", "#a9cb7c"];
 
@@ -97,7 +99,7 @@ function Content({ photos }: { photos: Photos }) {
                 <div key={l.name} className="col-lg-6">
                   <Tilt className="h-full rounded-3xl bg-paper p-5 md:p-7">
                     <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center">
-                      <Avatar src={photos[l.photo]} name={l.name} i={i} className="h-32 w-32 shrink-0 rounded-full border-4 border-white shadow-lg" />
+                      <Image src={l.image[0]} alt={l.name} width={128} height={128} className="h-32 w-32 shrink-0 rounded-full border-4 border-white object-cover object-top shadow-lg" />
                       <div>
                         <h3 className="text-2xl!">{l.name}</h3>
                         <p className="m-0 font-semibold text-pencil">{tr(l.role)}</p>

@@ -2,6 +2,9 @@ export type Lang = "en" | "ta";
 export type T = Record<Lang, string>;
 const t = (en: string, ta: string): T => ({ en, ta });
 
+import mr_kaja_photo from '@/assets/kaja_sir.png';
+import mr_uvaiz_photo from '@/assets/uvaish_english.png'
+
 /** Edit contact details and links here. */
 export const site = {
   name: "Stylish English Academy",
@@ -138,6 +141,7 @@ export const leaders = [
     experience: t("15+ years", "15+ ஆண்டுகள்"),
     bio: t("An English fluency guide with over 15 years of teaching. He helps students improve fluency, grammar, pronunciation, vocabulary and communication through simple, activity-based methods.", "15 ஆண்டுகளுக்கும் மேலான கற்பித்தல் அனுபவம் கொண்ட ஆங்கிலச் சரள வழிகாட்டி. எளிய, செயல்பாடு சார்ந்த முறைகளில் பயிற்சி அளிக்கிறார்."),
     skills: ["Spoken English", "English grammar", "Phonetics", "Reading and pronunciation", "Vocabulary", "Activity-based learning"],
+    image:[mr_kaja_photo],
   },
   {
     name: "R. Mohamed Uvaiz", photo: "uvaiz",
@@ -146,6 +150,7 @@ export const leaders = [
     experience: null,
     bio: t("Supports students through guidance, communication coaching, motivation, public speaking and personality development. He also leads the academy's social media and marketing.", "வழிகாட்டுதல், தொடர்புத் திறன் பயிற்சி, ஊக்குவிப்பு, மேடைப் பேச்சு, ஆளுமை வளர்ச்சி மூலம் மாணவர்களுக்கு உதவுகிறார். அகாடமியின் சமூக ஊடகப் பணிகளையும் கவனிக்கிறார்."),
     skills: ["Student support", "Communication coach", "Public speaker", "Motivational speaker", "Personality trainer", "Social media", "Performance marketing", "Event coordination"],
+    image:[mr_uvaiz_photo],
   },
 ];
 

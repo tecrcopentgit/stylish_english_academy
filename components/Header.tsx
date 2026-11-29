@@ -3,6 +3,8 @@ import { motion, useScroll, useSpring } from "motion/react";
 import { useState } from "react";
 import { nav, site, ui } from "@/lib/content";
 import { useLang } from "@/lib/lang";
+import header_logo from '@/assets/stylish_english_hub.jpeg';
+import Image from "next/image";
 
 export default function Header({ logo }: { logo?: string }) {
   const { lang, setLang, tr } = useLang();
@@ -21,7 +23,7 @@ export default function Header({ logo }: { logo?: string }) {
       <div className="container flex h-[4.5rem] items-center justify-between gap-2">
         <a href="#home" className="flex items-center gap-2 font-display text-lg font-extrabold leading-tight">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={logo ?? "/icon.svg"} alt="" width={40} height={40} className="h-10 w-10 rounded-xl object-cover" />
+          <Image src={header_logo} alt="" width={40} height={40} className="h-10 w-10 rounded-xl " />
           <span>Stylish English<br /><span className="text-sm font-semibold">Academy</span></span>
         </a>
         <nav className="hidden items-center text-[.95rem] xl:flex" aria-label="Main">{links}</nav>
